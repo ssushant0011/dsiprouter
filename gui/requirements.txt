@@ -22,7 +22,7 @@ pycryptodome
 pygtail
 PyMySQL
 pyOpenSSL
-python-ldap==3.4.4
+python-ldap==3.4.5
 python_crontab
 pytz
 recommonmark
